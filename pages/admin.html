@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WatchIT</title>
+    <link rel="icon" type="image/png" href="/pictures/watchit_icon.png">
+    <link rel="stylesheet" href="/css/admin.css">
+     <script src="/js/admin.js" defer ></script>
+</head>
+<body>
+   <header>
+        <img src="/pictures/watchit.png" alt="failed to load picture">
+
+        <button onclick=" window.location.href='../index.html'">Logout</button>     
+    </header>
+
+    <main>
+
+        <section>
+            <p class="mov">Movies</p>
+            <hr>
+        </section  >
+            
+        <section id="movies-section" class="movies-grid">
+
+        </section>
+
+        <hr>
+        <section class="admin-manage">
+            <p class="manage">Manage of Content</p>
+
+            <input type="radio" name="action" id="add" checked onclick="toggleForm('add')"> 
+            <label id="radio" for="add">Add / Edit Movie</label>        
+            <input type="radio" name="action" id="delete" onclick="toggleForm('delete')"> 
+            <label id="radio" for="delete">Delete Movie</label>
+
+            <form   id="add-edit-form">
+
+                <label for="id">Movie-Id</label><br>
+                <input type="number" id="id" required placeholder="Id" min="1"> 
+                
+                <br><br>
+
+                <label for="title">Title</label><br>
+                <input type="text" id="title" required placeholder="Movie-Title"><br><br>
+
+                <label for="image">Image-path</label><br>
+                <input type="text" id="image" required placeholder="Path"><br><br>
+
+                <label for="description">Description</label><br>
+                <input type="text" id="description" required placeholder="Movie-description"><br><br>
+
+                <label for="year">Release-Year</label><br>
+                <input type="number" id="year" required placeholder="Release-Year"><br><br>
+
+                <label for="genre">Genre</label><br>
+                <input type="text" id="genre" required placeholder="Movie-Genre"><br><br>
+
+                <label for="rating">Rating</label><br>
+                <input type="text" id="rating" required placeholder="Movie-Rate"><br><br>
+
+
+
+                <input type="submit" value="Add/Edit" id="add-edit-submit" >
+               
+
+            </form>
+            <form hidden id="delete-form">
+
+                <label for="id">Movie-Id</label><br>
+                <input type="number" id="deleteid" required placeholder="Id" min="1"> 
+
+                 <input type="submit" value="Delete" id="delete-submit" >
+
+            </form>
+        </section>
+    </main>
+</body>
+</html>

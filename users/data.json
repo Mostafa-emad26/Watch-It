@@ -1,0 +1,159 @@
+{
+  "users": [
+    {
+      "id": "0",
+      "fullname": "Admin",
+      "email": "admin@gmail.com",
+      "password": "00000",
+      "age": 21,
+      "gender": "male",
+      "watchlist": []
+    },
+    {
+      "id": "1",
+      "fullname": "kerolous romany",
+      "email": "kero@gmail.com",
+      "password": "0123456789",
+      "age": 21,
+      "gender": "male",
+      "watchlist": []
+    },
+    {
+      "id": "2",
+      "fullname": "mero",
+      "email": "mero@gmail.com",
+      "password": "0123456789",
+      "age": 50,
+      "gender": "female",
+      "watchlist": []
+    },
+    {
+      "id": "3",
+      "fullname": "tamer",
+      "email": "tamer@gmail.com",
+      "password": "0123456789",
+      "age": 50,
+      "gender": "male",
+      "watchlist": []
+    }
+  ],
+  "movies": [
+    {
+      "id": "1",
+      "title": "رامبو",
+      "image": "/moviespic/rambo.png",
+      "description": "A mind-bending thriller",
+      "releaseYear": 2010,
+      "genre": "Sci-Fi",
+      "rating": 8.8
+    },
+    {
+      "id": "2",
+      "title": "Gods Of Egypt",
+      "image": "/moviespic/gods-of-egypt.png",
+      "description": "is a fantasy adventure film where a mortal hero teams up with the god Horus to save Egypt from the dark god Set.",
+      "releaseYear": 2016,
+      "genre": "adventure",
+      "rating": 5.4
+    },
+    {
+      "id": "3",
+      "title": "الفيل الازرق",
+      "image": "/moviespic/blue-elephant.png",
+      "description": "An Egyptian psychological thriller about a psychiatrist who encounters strange cases.",
+      "releaseYear": 2014,
+      "genre": "Thriller",
+      "rating": 8.5
+    },
+    {
+      "id": "4",
+      "title": "The Conjuring",
+      "image": "/moviespic/the-conjuring.png",
+      "description": "A chilling horror film following paranormal investigators Ed and Lorraine Warren as they confront a dark presence haunting a family.",
+      "releaseYear": 2013,
+      "genre": "Horror",
+      "rating": 7.5
+    },
+    {
+      "id": "5",
+      "title": "تراب الماس",
+      "image": "/moviespic/diamond-dust.png",
+      "description": "An Egyptian crime thriller about a young man who discovers dark secrets after his father's death.",
+      "releaseYear": 2018,
+      "genre": "Crime",
+      "rating": 8
+    },
+    {
+      "id": "6",
+      "title": "The Meg",
+      "image": "/moviespic/the-meg.png",
+      "description": "A sci-fi action thriller about a deep-sea crew who encounters a massive prehistoric shark known as the Megalodon.",
+      "releaseYear": 2018,
+      "genre": "Action, Sci-Fi, Thriller",
+      "rating": 5.7
+    },
+    {
+      "id": "7",
+      "title": "شقو",
+      "image": "/moviespic/shaqo.png",
+      "description": "An Egyptian action thriller about a group of outlaw friends whose dangerous jobs drag them into deadly crises.",
+      "releaseYear": 2024,
+      "genre": "Action, Thriller",
+      "rating": 6.8
+    },
+    {
+      "id": "8",
+      "title": "Godzilla vs Kong",
+      "image": "/moviespic/godzilla-vs-kong.png",
+      "description": "An epic monster showdown where Godzilla and King Kong clash in a battle that will determine the fate of the world, while humanity uncovers hidden secrets of the Titans.",
+      "releaseYear": 2021,
+      "genre": "Action, Sci-Fi, Adventure",
+      "rating": 6.3
+    },
+    {
+      "id": "9",
+      "title": "Harry Potter and the Goblet of Fire",
+      "image": "/moviespic/harry-potter-goblet.png",
+      "description": "Harry Potter is unexpectedly chosen as a competitor in the dangerous Triwizard Tournament, facing dragons, mermaids, and dark forces as Voldemort returns.",
+      "releaseYear": 2005,
+      "genre": "Fantasy, Adventure",
+      "rating": 7.7
+    },
+    {
+      "id": "10",
+      "title": "ابو نسب",
+      "image": "/moviespic/abo-nasab.png",
+      "description": "An Egyptian comedic action film about a quirky pediatrician who, just before his wedding, discovers his bride’s father is a notorious criminal, leading to a chaotic clash of gangs.",
+      "releaseYear": 2023,
+      "genre": "Comedy, Action",
+      "rating": 5.3
+    },
+    {
+      "id": "11",
+      "title": "The Maze Runner",
+      "image": "/moviespic/the-maze-runner.png",
+      "description": "A teen arrives in a mysterious glade surrounded by a labyrinth full of deadly creatures and, together with other amnesiac youths, must find a way out.",
+      "releaseYear": 2014,
+      "genre": "Action, Mystery, Sci-Fi, Thriller",
+      "rating": 6.8
+    },
+    {
+      "id": "12",
+      "title": "Annabelle",
+      "image": "/moviespic/annabelle.png",
+      "description": "A couple experiences terrifying supernatural events after bringing home a vintage doll possessed by a demonic entity.",
+      "releaseYear": 2014,
+      "genre": "Horror, Thriller",
+      "rating": 5.4
+    },
+    {
+      "id": "13",
+      "title": "الممر",
+      "image": "/moviespic/el-mammar.png",
+      "description": "An Egyptian war epic following a group of commandos led by a heroic officer as they fight bravely against Israeli forces after the 1967 defeat.",
+      "releaseYear": 2019,
+      "genre": "War, Drama, Action",
+      "rating": 8.2
+    }
+  ]
+}

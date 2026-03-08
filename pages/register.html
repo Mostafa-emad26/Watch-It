@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WatchIT</title>
+    <link rel="icon" type="image/png" href="/pictures/watchit_icon.png">
+    <link rel="stylesheet" href="/css/register.css">
+    <script src="/js/register.js" defer></script>
+</head>
+<body>
+    
+    <header>
+        <img src="/pictures/watchit.png" alt="failed to load picture">
+
+        <button onclick=" window.location.href='/pages/login.html'">Sign in</button>     
+    </header>
+
+    <main>
+
+        <section>
+
+            <h3>Create your account</h3>
+
+            <p>Sign up via the below</p>
+            <hr>
+
+        </section>
+
+        <section>
+            <form id="registerform">
+
+                <label for="fullname">Full Name</label><br>
+                <input type="text" id="fullname" required placeholder="Full Name"> 
+                
+                <br><br>
+
+                <label for="email">Email</label><br>
+                <input type="email" id="email" required placeholder="Email"> 
+                
+                <br><br>
+
+                <label for="password">Password</label><br>
+                <input type="password" id="password" required placeholder="Password" minlength="10">
+
+                <br><br>
+
+                <label for="age">Age</label><br>
+                <input type="number" id="age" required placeholder="Age" min="5" max="120" lang="en">
+                
+                <br><br>
+
+                <label>Gender</label><br>
+
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label><br>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+                
+                <br><br>
+
+                <p hidden id="notvalid">This email is already registered. Please use another email or log in.</p>
+
+                <input type="submit" value="Register" id="submit" >
+
+                <p class="login">Already have an account? <a href="/pages/login.html">Sign in</a></p>
+
+            </form>
+        </section>
+
+    </main>
+</body>
+</html>

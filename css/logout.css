@@ -1,0 +1,65 @@
+body {
+
+    background-color: black;
+    color: white;
+}
+
+header {
+
+    background-color: black;
+    position: fixed;
+    top: 0;           
+    left: 0;
+    width: 100%;    
+    display: flex;                
+    justify-content: space-between; 
+    align-items: center;
+}
+
+main {
+
+    margin: 150px auto 100px;
+    text-align: center;
+    font-weight:bold;
+    font-size: 50px;
+    width: 40%;
+    border: 1px solid #a5a5a5;
+    border-radius: 10px;
+   
+}
+
+main p {
+
+    color: #DCA523;
+    font-weight: bold;
+    font-size: 30px;
+    padding: 5% 20%;
+    
+}
+
+main .logout {
+
+     background-color: #DCA523;
+    width: 20%;
+    height: 50px;
+    margin-right: 5%;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: large;
+    cursor: pointer;
+}
+
+main .cancel {
+
+    background-color: #ffffff;
+    color: #DCA523;
+    margin: 20px;
+    width: 20%;
+    height: 50px;
+    margin-right: 5%;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: large;
+    cursor: pointer;
+
+}

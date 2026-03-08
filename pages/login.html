@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WatchIT</title>
+    <link rel="icon" type="image/png" href="/pictures/watchit_icon.png">
+    <link rel="stylesheet" href="/css/login.css">
+    <script src="/js/login.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <img src="/pictures/watchit.png" alt="failed to load picture">
+
+        <button onclick=" window.location.href='/pages/register.html'">Create Account</button>     
+    </header>
+
+    <main>
+
+        <section>
+
+            <h3>Sign in</h3>
+
+            <p>Sign in via the below</p>
+            <hr>
+
+        </section>
+
+        <section>
+
+            <form id="loginform">
+
+                <label for="email">Email</label><br>
+                <input type="email" id="email" required placeholder="Email"> 
+                
+                <br><br>
+
+                <label for="password">Password</label><br>
+                <input type="password" id="password" required placeholder="Password"><br><br>
+
+                <p hidden id="notvalid">Incorrect Email or Password. Please try again</p>
+
+                <input type="submit" value="Sign in" id="submit" >
+                <p class="register">Don&apos;t have an account? <a href="/pages/register.html">Sign Up</a></p>
+
+            </form>
+
+        </section>
+
+    </main>
+    
+</body>
+</html>
